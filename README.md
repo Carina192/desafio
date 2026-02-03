@@ -6,6 +6,9 @@ Este projeto demonstra como converter texto em voz utilizando a biblioteca gTTS 
 ## Como funciona
 O código lê uma string escrita diretamente no programa e gera um arquivo de áudio (`saida.mp3`) que é reproduzido automaticamente no Windows.
 
+#Antes de executar o código, é necessário instalar a biblioteca gTTS
+python -m pip install gTTS
+
 ## Código de exemplo
 
 ```python
